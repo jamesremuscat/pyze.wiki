@@ -30,3 +30,11 @@ This list details some of the known issues and inconsistencies identified with R
 # HVAC status
 ## Data is inaccurate
   - I've never seen `hvacStatus` be anything other than `off`, even when preconditioning is in progress.
+
+# Lock status
+## Endpoint is unimplemented
+  - This endpoint returns `501: Not Implemented`. It's unclear if an implementation of this endpoint will be made available.
+
+# Location
+## Endpoint is unimplemented
+  - This endpoint returns `501: Not Implemented`. It's unclear if an implementation of this endpoint will be made available.
