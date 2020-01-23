@@ -5,6 +5,9 @@ This list details some of the known issues and inconsistencies identified with R
 ## Status does not update, car does not respond to commands
 - The Zoe will not update its status in "deep sleep" - about ten minutes after you lock the car, unless it's charging. It will periodically wake from this state when plugged in, or if it receives some commands (such as "start preconditioning").
 - The telematic control unit (TCU) in the Zoe can be flaky and sometimes needs a reset before it will talk to Renault's servers.
+## Some endpoints return 403 (`Access is denied for this resource`)
+- You need the correct sort of ZE subscription to be able to access some endpoints. For reasons unlikely to become clear, Renault split access to the API into two packages, in the UK called "MY ZE Connect with navigation" and the improbably-spelled "MY ZE Inter@ctive". One's supposedly for read-only access, and one is supposed to also allow preconditioning and charge scheduling. You get both when you buy the car(!). Make sure both are active on your account.
+- It takes a long time for Renault's systems to update to reflect account changes. If you've recently signed up or renewed a subscription, try again tomorrow.
 
 # Battery status
 
@@ -24,3 +27,6 @@ This list details some of the known issues and inconsistencies identified with R
 ## Data is not available
   - Currently (2020-01-23) this endpoint is broken at Renault's end and returns a 500 Server Error: `java.time.ZonedDateTime cannot be cast to java.time.YearMonth`. This is not a bug with Pyze.
  
+# HVAC status
+## Data is inaccurate
+  - I've never seen `hvacStatus` be anything other than `off`, even when preconditioning is in progress.
