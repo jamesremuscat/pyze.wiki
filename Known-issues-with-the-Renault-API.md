@@ -22,6 +22,8 @@ This list details some of the known issues and inconsistencies identified with R
 # Charge history
 ## Data is not available
 - Sometimes this endpoint returns an empty list. (I've never seen any data there, but others have.)
+## Available data is inconsistent
+- Sometimes `chargeStartTime` will be missing, even if there's a `chargeEndTime`.
 
 # Charge stats
 ## Data is not available
