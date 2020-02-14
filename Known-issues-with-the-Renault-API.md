@@ -32,7 +32,7 @@ This list details some of the known issues and inconsistencies identified with R
 ## Units
 - `totalMileage` is given in kilometres.
 ## Available data is inconsistent
-- Sometimes `totalMileage` is not present in the response (#37).
+- Sometimes `totalMileage` is [not present in the response](https://github.com/jamesremuscat/pyze/issues/37).
 
 # HVAC status
 ## Data is inaccurate
