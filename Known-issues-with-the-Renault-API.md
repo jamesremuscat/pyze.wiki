@@ -31,6 +31,8 @@ This list details some of the known issues and inconsistencies identified with R
 # Cockpit
 ## Units
 - `totalMileage` is given in kilometres.
+## Available data is inconsistent
+- Sometimes `totalMileage` is not present in the response (#37).
 
 # HVAC status
 ## Data is inaccurate
