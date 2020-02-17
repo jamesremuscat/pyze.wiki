@@ -25,6 +25,11 @@ This list details some of the known issues and inconsistencies identified with R
 ## Available data is inconsistent
 - Sometimes `chargeStartTime` will be missing, even if there's a `chargeEndTime`.
 
+# Charge schedule
+## Changes sometimes have no effect
+- Regularly (maybe 1 in 2, maybe 2 in 3 requests), changes made with a `POST` to `actions/charge-schedule` are acknowledged by the server, but never make it as far as the vehicle. (This is true for both v1 and v2 of the API.) 
+  - Often in this scenario, the _old_ ZE Services API shows the new schedule as `DRAFT` - there appears to be no equivalent of the "send to car and activate" function that the ZE API had to rectify this problem.
+
 # Charge stats
 ## Data is not available
 - Sometimes this endpoint returns an empty list. (I've never seen any data there, but others have.)
