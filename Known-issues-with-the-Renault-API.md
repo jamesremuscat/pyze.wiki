@@ -51,4 +51,4 @@ This list details some of the known issues and inconsistencies identified with R
 
 # Location
 ## Endpoint is unimplemented
-  - This endpoint returns `501: Not Implemented`. It's unclear if an implementation of this endpoint will be made available.
+  - This endpoint returns `501: Not Implemented` for some users. [For others it works as expected](https://github.com/jamesremuscat/pyze/issues/45).
