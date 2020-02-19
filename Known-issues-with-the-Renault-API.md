@@ -8,6 +8,8 @@ This list details some of the known issues and inconsistencies identified with R
 - You need the correct sort of ZE subscription to be able to access some endpoints. For reasons unlikely to become clear, Renault split access to the API into two packages, in the UK called "MY ZE Connect with navigation" and the improbably-spelled "MY ZE Inter@ctive". One's supposedly for read-only access, and one is supposed to also allow preconditioning and charge scheduling. You get both when you buy the car(!). Make sure both are active on your account.
 - It takes [a long time for Renault's systems to update to reflect account changes](https://github.com/jamesremuscat/pyze/issues/28#issuecomment-573460573). If you've recently signed up or renewed a subscription, try again tomorrow.
 - Sometimes stuff just stops working. Try logging in again, or waiting until tomorrow.
+## Some endpoints return 50x errors (`Bad Gateway`, `Service Unavailable`, etc.)
+- These tend to be transient errors on Renault's end that disappear after a few hours.
 
 # Battery status
 ## Available data is inconsistent or incorrect
